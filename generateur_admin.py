@@ -1,4 +1,4 @@
-0import hashlib
+import hashlib
 
 
 def generer_cle_pour_client(machine_id):
